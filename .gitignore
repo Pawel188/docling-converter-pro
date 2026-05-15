@@ -1,0 +1,9 @@
+ocr/
+__pycache__/
+*.pdf
+*.md
+!README.md
+temp_*.pdf
+*.djvu
+*.log
+.DS_Store
